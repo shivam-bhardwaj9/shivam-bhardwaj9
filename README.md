@@ -1,21 +1,31 @@
-# Hi, I'm Shivam Bhardwaj 👋
+<div align="center">
 
-**Full Stack Developer (React, Node.js, PostgreSQL)**
-🎓 BCA, IGNOU (graduating 2027) · 📍 Delhi, India
-💼 Open to Software Developer and Full Stack Developer roles (on-site, hybrid or remote)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:339933&height=180&section=header&text=Shivam%20Bhardwaj&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Shivam Bhardwaj banner" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=339933&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;React+%2B+Node.js+%2B+PostgreSQL;Building+things+that+actually+ship" alt="Typing animation" />
 
-## About Me
+**BCA @ IGNOU (2027) · Delhi, India · Open to Full Stack roles**
 
-- I build full stack web apps: React on the frontend, Node.js/Express REST APIs and PostgreSQL on the backend.
-- Interned at Xyronix Labs and Vertex Development.
-- I run [PixelPen Studio](https://pixelpenstudio.in), a small web design agency, where I build client websites.
-- Contributor in GSSoC 2026 (open source).
+</div>
 
 ---
 
-## Tech Stack
+## 🧑‍💻 `whoAmI.js`
+
+```js
+const shivam = {
+  role: "Full Stack Developer (Fresher)",
+  stack: ["React", "Node.js", "Express", "PostgreSQL"],
+  experience: ["Xyronix Labs (intern)", "Vertex Development (intern)"],
+  sideQuest: "Running PixelPen Studio, a small web design agency",
+  openSource: "GSSoC 2026",
+  lookingFor: "Software Developer / Full Stack roles (on-site, hybrid, remote)",
+};
+```
+
+---
+
+## 🧰 Toolbox
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -28,27 +38,32 @@
 
 ---
 
-## Projects
+## 🚀 Things I've Built
 
-### [Committee Manager](https://github.com/shivam-bhardwaj9/Committee-Manager)
-Full stack app to track members and monthly payments in a rotating savings committee (chit fund).
-- **Stack:** React, Node.js/Express, PostgreSQL
-- **Deployed on:** Render (backend), Neon (database), Firebase Hosting (frontend)
-
-### Real-Time Location Sharing App
-Live location sharing with real-time sync over WebSockets.
-- **Stack:** React, Node.js, Socket.io
-
-### AI-Based Social Media Post Generator
-Generates social media posts by calling third-party AI/LLM APIs.
-- **Stack:** React, Tailwind CSS, AI APIs
-
-### [Portfolio Website](https://github.com/shivam-bhardwaj9/portfolio-website)
-My personal portfolio, built with HTML, CSS and JavaScript.
+| Project | What it does | Stack |
+|---|---|---|
+| 💰 **[Committee Manager](https://github.com/shivam-bhardwaj9/Committee-Manager)** | Tracks members and monthly payments for rotating savings committees (chit funds). Live on Render, Neon and Firebase. | React · Node.js/Express · PostgreSQL |
+| 📍 **Real-Time Location Sharing** | See people's live location update instantly over WebSockets. | React · Node.js · Socket.io |
+| ✍️ **AI Social Media Post Generator** | Turns an idea into ready-to-post content using LLM APIs. | React · Tailwind CSS · AI APIs |
+| 🌐 **[Portfolio Website](https://github.com/shivam-bhardwaj9/portfolio-website)** | My personal corner of the internet. | HTML · CSS · JavaScript |
 
 ---
 
-## Connect
+## 🌱 Right Now
 
-- [LinkedIn](https://www.linkedin.com/in/shivam-bhardwaj-a90539253)
-- shivambhardwaj9910@gmail.com
+- 🔨 Building full stack projects and applying for developer roles
+- 🤝 Contributing to open source (GSSoC 2026)
+- 🎯 Goal: join a team where I can ship real products and keep learning fast
+
+---
+
+## 📬 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-bhardwaj-a90539253)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivambhardwaj9910@gmail.com)
+
+<div align="center">
+
+*"It works on my machine" is not a deployment strategy. 😄*
+
+</div>
